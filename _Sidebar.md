@@ -1,5 +1,5 @@
 * [Home](https://github.com/AndBible/and-bible/wiki)
-* [Support](https://github.com/AndBible/and-bible/wiki/Support)
+* [Support](Support)
   * [Tutorials](https://github.com/AndBible/and-bible/wiki/Support#tutorial-videos)
 * [FAQ (English)](https://github.com/AndBible/and-bible/wiki/FAQ)
   * [Finnish](https://github.com/AndBible/and-bible/wiki/Finnish-FAQ)
