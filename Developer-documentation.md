@@ -41,7 +41,7 @@ For running tests, you need to install test modules. There is one module in test
 
 - Consider writing unit tests (whether it is very important or not depends on the type of code you write)
 - Run tests and fix any that happen to be broken after your improvements
-- Create pull request towards master branch
+- Create pull request from your [feature branch](#branch-naming) towards main branch
 
 ### Code style guide
 
