@@ -33,6 +33,8 @@ Everyone is welcome to help translating AndBible to different languages via easy
 # Make a how-to guide for a feature
 If you want to create or update a guide, please [open a request](https://github.com/AndBible/docs/issues/new) with your wording or [media](#create-media), or just ask for feedback on your idea before you start. You can help AndBible users by making a guide to appear in the app, website, or both!
 
+(And if you're a developer, you can head straight to the [readthedocs project](https://github.com/AndBible/docs) and make a fork + PR)
+
 # Develop for AndBible
 Do you know Android development, Kotlin, Javascript and/or Vue.js? These are the main technologies used in the project. If you are a developer, your skills might be of great use in this project. Pull requests are welcome! See [[developer documentation | Developer-documentation]] for a setup walkthrough and simple steps to make your first PR.
 
