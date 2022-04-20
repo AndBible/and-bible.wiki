@@ -4,6 +4,7 @@
 * [FAQ (English)](FAQ)
   * [Finnish](Finnish-FAQ)
 * [How to contribute](How-to-contribute)
+  * [Where is everything?](Where-is-everything)
   * [Developer documentation](Developer-documentation)
   * [Translate User Interface](Translating-User-Interface)
   * [Beta testing](Beta-testing)
