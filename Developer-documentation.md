@@ -23,7 +23,7 @@ Other steps which may be required:
 ### Run separate debug app on your device
 It is possible to install And Bible as 2 different IDs on your device. This is really having 2 installs of And Bible on one device. To build the debug version as a separate app, simply open `local.properties` file (which is in the root of the development project), and add this line at the bottom: `APP_SUFFIX=.debug`
 
-Now when you build the app it will create a separate And Bible application on your device. **Please note** that both icons and app titles look exactly the same, so you have to figure out which one is which.
+Now when you build the app it will create a separate And Bible application on your device.
 
 ## Coding And Bible
 
