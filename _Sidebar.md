@@ -1,6 +1,6 @@
-* [Home](https://github.com/AndBible/and-bible/wiki)
+* [Home](./)
 * [Support](Support)
-  * [Tutorials](https://github.com/AndBible/and-bible/wiki/Support#tutorial-videos)
+  * [Tutorials](Support#tutorial-videos)
 * [FAQ (English)](https://github.com/AndBible/and-bible/wiki/FAQ)
   * [Finnish](https://github.com/AndBible/and-bible/wiki/Finnish-FAQ)
 * [How to contribute](https://github.com/AndBible/and-bible/wiki/How-to-contribute)
