@@ -10,7 +10,7 @@ Below are specific ways you can contribute, with more information about each.
 > In addition to this guide, we have a [[treasure map | Where-is-everything]]! Use it to find the location of any precious AndBible resource.
 
 ## Build the community
-* Help other users who have questions by joining our [Google discussion group](https://groups.google.com/g/and-bible), [Telegram group](https://t.me/andbible), or [Matrix group](https://app.element.io/#/room/#andbible:matrix.org).
+* Help other users who have questions by joining our [Telegram](https://t.me/andbible), [Matrix](https://app.element.io/#/room/#andbible:matrix.org), or [Google discussion](https://groups.google.com/g/and-bible) group.
 * Promote our Bible Study App whenever you can, especially by giving us a good review on [Google Play Store](https://play.google.com/store/apps/details?id=net.bible.android.activity).
 * Advertise: make videos, reviews, blogs...
 
