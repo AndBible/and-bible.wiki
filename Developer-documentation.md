@@ -39,9 +39,10 @@ For running tests, you need to install test modules. There is one module in test
 
 ## Contributing code
 
+- Fork the repo
 - Consider writing unit tests (whether it is very important or not depends on the type of code you write)
 - Run tests and fix any that happen to be broken after your improvements
-- Create pull request from your [feature branch](#branch-naming) towards one of these branches:
+- Create pull request from your fork's feature branch (see [naming convention](#branch-naming)) towards one of these branches:
   - develop (for new features)
   - current-stable (for bugfixes or minor improvements)
 
