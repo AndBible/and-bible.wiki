@@ -73,7 +73,7 @@ Our recommended options:
 to take advantage of our app. For something like 50-100€ you will get more than enough power to run our app (yes, it does not need to be that powerfull). Tablet device is best suited for using And Bible as you will surely appreciate the extra cm²s it provides when studying the Bible with multiple windows. 
  - You could [run the app on Windows 11](https://andbible.readthedocs.io/en/latest/getting_started.html#windows-11-setup) (it runs Android apps)
  - You could install [MEmu](https://www.memuplay.com/) or [BlueStack](https://www.bluestacks.com/) to run it emulated on older Windows versions or Mac OSX
- - There is another sword-based app called [Bishop](https://wiki.crosswire.org/Frontends:Bishop), that works both on Android as well as IOS.
+ - There is another sword-based app called [Bishop](https://wiki.crosswire.org/Frontends:Bishop), that works both on Android as well as IOS. You could try that.
  - For iPhone, there is another sword-based app, called PocketSword, that you might want to try. 
 
 ## I have downloaded one Bible but how do I download more Bibles, commentaries etc. ##
