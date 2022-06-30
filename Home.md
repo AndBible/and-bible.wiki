@@ -3,9 +3,9 @@
 
 # Bible Study App 
 
-Bible Study App (And Bible) is an open source, offline Android Bible study application.
+Bible Study App (AndBible) is an open source, offline Android Bible study application.
 
 [Home page](https://andbible.github.io/)  
 [Play Store app page](https://market.android.com/details?id=net.bible.android.activity)  
-And Bible uses the [JSword](https://www.crosswire.org/jsword) library to access Sword modules.
+AndBible uses the [JSword](https://www.crosswire.org/jsword) library to access Sword modules.
 A large number of Bible, commentary, and dictionary modules in hundreds of languages are provided by Crosswire.
