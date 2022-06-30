@@ -1,4 +1,4 @@
-And Bible notes and bookmarks are stored only on the phone, aside from Google's app backup if your device settings are that way.
+AndBible notes and bookmarks are stored only on the phone, aside from Google's app backup if your device settings are that way.
 
 Here's how you can backup and restore your app data (that is, notes, bookmarks, reading plan status, workspaces):
 1. Click menu icon on top left and scroll down to "Backup & Restore"
@@ -6,7 +6,7 @@ Here's how you can backup and restore your app data (that is, notes, bookmarks, 
 3. Click "Share" or "Phone Storage". With share you can save to Telegram, or send it to someone via Whatsapp or email, and then you have a copy there. Phone storage let's you select where you want to save the file in your storage.
 
 4. To restore the backup file, get the file into the new phone, or wherever you want the backup to be restored to.
-5. Install And Bible on new phone if needed, and this is optional, but things would probably work smoother if you would first download all the modules (Bible versions and commentaries) that you had before.
+5. Install AndBible on new phone if needed, and this is optional, but things would probably work smoother if you would first download all the modules (Bible versions and commentaries) that you had before.
 6. Click menu icon on top left and scroll down to "Backup & Restore"
 7. Click "Restore application database from..." and select the backup file
 
