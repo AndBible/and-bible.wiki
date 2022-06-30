@@ -1,7 +1,7 @@
 # Do you need help? 
 
 You can ask questions that other users might be able to answer:
- - via **And Bible users** group in [Telegram](https://t.me/andbible) or [Matrix](https://matrix.to/#/#andbible:matrix.org) (these are bridged together (connected), so you can choose which platform you like best)
+ - via **AndBible users** group in [Telegram](https://t.me/andbible) or [Matrix](https://matrix.to/#/#andbible:matrix.org) (these are bridged together (connected), so you can choose which platform you like best)
  - Mailing list [at Google Groups](https://groups.google.com/g/and-bible).
 
 You can ask questions directly from development team
