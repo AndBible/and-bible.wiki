@@ -1,4 +1,4 @@
-And Bible is an open-source community project. In practice, this means that anyone with suitable skills can, and is encouraged to, contribute to the project.
+AndBible is an open-source community project. In practice, this means that anyone with suitable skills can, and is encouraged to, contribute to the project.
 
 TL;DR To start a contribution of any kind, [open an "Issue"](https://github.com/AndBible/and-bible/issues/new/choose) or [comment on an existing one](https://github.com/AndBible/and-bible/issues), to let us know what you are interested in working on.
 
