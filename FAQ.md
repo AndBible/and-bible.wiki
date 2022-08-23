@@ -25,7 +25,7 @@ If you still have ESV on your other device, you can get ESV from your old device
 restoring on new device. Please see https://youtu.be/2zcme61EajQ how to do it via "backup modules" feature.
 This applies to AndBible 3.3 and later.
 
-## Please add module X to And Bible!
+## Please add module X to AndBible!
 
 Modules to AndBible are provided via JSword engine, which uses Sword modules by Crosswire and couple
 of other freely available module repositories. Thus, you should primarily make your requests to Crosswire modules team.
@@ -36,7 +36,7 @@ Instructions how to contact copyright holders](https://wiki.crosswire.org/Copyri
 If the text is not copyrighted (i.e. it is public domain), there could be a shortcut to get it quickly to 
 AndBible. In that case, please contact us. 
 
-## I found text issue in one of the Bible / Commentary etc. modules in And Bible. 
+## I found text issue in one of the Bible / Commentary etc. modules in AndBible. 
 
 AndBible developers don't fix module issues. Modules used by AndBible are provided primarily via JSword engine which uses Sword modules made by multiple providers. You can determine who provides the module from the Download Documents list. If you have an issue we encourage you to contact them directly.
 
@@ -46,7 +46,7 @@ AndBible developers don't fix module issues. Modules used by AndBible are provid
 
 **AndBible/AndBible Extra:** Raise and issue on our [Github issues page](https://github.com/AndBible/and-bible/issues)
 
-## I have older phone, that doesn't have Android 5.0+. Can I use And Bible?
+## I have older phone, that doesn't have Android 5.0+. Can I use AndBible?
 
 Yes, you can download older versions here:
 | Android | AB Version | Link to download |
@@ -55,7 +55,7 @@ Yes, you can download older versions here:
 | 4.4 (KitKat) and newer | 3.2.343 (Not supported) | [Download](https://github.com/AndBible/and-bible/releases/tag/v3.2.343) |
 | 5.0 (Lollipop) and newer| Latest | [Download](https://github.com/AndBible/and-bible/releases/latest) |
 
-## Is there any way to change the voice of the speech synthesis in And Bible?
+## Is there any way to change the voice of the speech synthesis in AndBible?
 
 How voice is changed varies between different TTS engines. 
 
@@ -108,7 +108,7 @@ You can exit the application like any other android application by going to home
 Android memory management might stop the application if it needs memory for other apps. In normal Android applications
 there is (and should not) be a specific exit button.
 
-## Where do the Bible translations for And Bible come from?
+## Where do the Bible translations for AndBible come from?
 
 All documents available in AndBible are either in the public domain or are licensed such that they are permitted for distribution. You can see a full list of them at these sites:
 * https://crosswire.org
