@@ -37,6 +37,6 @@ put your MyBible module file (here `FIASUTa.bbl.mybible`) in your module folder 
 with name `module.mybible`, i.e here: `./modules/texts/MyBible/FiAapeli/module.mybible`.
 
 `AndBibleMinimumVersion` refers to build number (the last three digits in the version, i.e 4.0.678).
-`ModDrv` can be either `MyBibleBible`, `MyBibleCommentary`, or `MyBibleDictionary` depending on the type of the content.
+`ModDrv` can be either `MySwordBible`, `MySwordCommentary`, or `MySwordDictionary` depending on the type of the content.
 
 ### Please note that this is unsupported and experimental feature. It might or might not work. Use at your own risk!
