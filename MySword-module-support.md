@@ -1,4 +1,4 @@
-## Users: MyBible module support (Experimental)
+## Users: MySword module support (Experimental)
 
 Starting from `4.0.678` there is an experimental module support for MySword module format, more specifically for Bible, Commentary and Dictionary modules.
 
