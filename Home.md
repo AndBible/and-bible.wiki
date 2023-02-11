@@ -8,4 +8,4 @@ Bible Study App (AndBible) is an open source, offline Android Bible study applic
 [Home page](https://andbible.github.io/)  
 [Play Store app page](https://market.android.com/details?id=net.bible.android.activity)  
 AndBible uses the [JSword](https://www.crosswire.org/jsword) library to access Sword modules.
-A large number of Bible, commentary, and dictionary modules in hundreds of languages are provided by Crosswire. See also support for [3rd party module formats](3rd-party-module-formats)
+A large number of Bible, commentary, and dictionary modules in hundreds of languages are provided by Crosswire. See also support for [3rd party module formats](Supported-3rd-party-module-formats)
