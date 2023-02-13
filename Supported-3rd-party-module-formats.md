@@ -1,6 +1,6 @@
 # Supported 3rd party module formats
 
-Status: Support is currently experimental. We are making the support better in next major release.
+Status: Support is currently experimental. We are making the user interface and support better in next major release.
 
 - You need at least 4.0.681 for the following functions to work.
 - To install modules: 
