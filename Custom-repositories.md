@@ -18,7 +18,7 @@ Sword repository should contain manifest json file of the following format:
 ```
 In this example, repository structure will be found in https://andbible.github.io/data/andbible/test (AndBible will look for mods.d.tar.gz file for module conf files index) and module zip files in https://andbible.github.io/data/andbible/test/zip. Only HTTPS repositories are supported (i.e. type can be only sword-https).
 
-## User point of view
+## Usage
 
 User can paste either `https://andbible.github.io/data/andbible/test/manifest.json` or `https://andbible.github.io/data/andbible/test` into "Repository URL" field. 
 
