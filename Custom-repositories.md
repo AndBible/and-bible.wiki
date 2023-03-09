@@ -25,3 +25,8 @@ User can paste either `https://andbible.github.io/data/andbible/test/manifest.js
 ## Non-manifest repositories
 
 If repository does not contain manifest file, user can paste repository root folder to "Repository URL" as well. Repository must contain "packages" directory (containing zip files) directly under repository root folder.
+
+
+## MyBible repositories
+
+Mybible repositories [as documented here](https://docs.google.com/document/d/1ZxHHuw7k5BPJ2C0PDacExjfXe8Is11SoREhHGEjrTkU/edit#) are supported also. Only limitation is that only HTTPS connections are supported (AndBible does not event try to download unencrypted HTTP at all). If http URLs are present, https is tried instead.
