@@ -36,6 +36,8 @@ Instructions how to contact copyright holders](https://wiki.crosswire.org/Copyri
 If the text is not copyrighted (i.e. it is public domain), there could be a shortcut to get it quickly to 
 AndBible. In that case, please contact us. 
 
+If you know that a module is available in MySword or MyBible applications, it is possible to install it in ANdBible too, see [instructions here](https://github.com/AndBible/and-bible/wiki/Supported-3rd-party-module-formats).
+
 ## I found text issue in one of the Bible / Commentary etc. modules in AndBible. 
 
 AndBible developers don't fix module issues. Modules used by AndBible are provided primarily via JSword engine which uses Sword modules made by multiple providers. You can determine who provides the module from the Download Documents list. If you have an issue we encourage you to contact them directly.
