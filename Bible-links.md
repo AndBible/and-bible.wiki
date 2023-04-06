@@ -10,6 +10,8 @@ We also support StepBible.org links in the following format
 
  - https://stepbible.org?q=reference=REF&document=FinRK&v11n=KJV
 
+(document and v11n are not supported by StepBible but you can use them if you target AndBible)
+
 And bible.com:
 
  - https://www.bible.com/fi/bible/1745/1SA.13.FINRK
