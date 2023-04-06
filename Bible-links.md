@@ -18,7 +18,11 @@ And bible.com:
 
  - https://andbible.org/bible/1Sam.1.2?document=FinRK&v11n=KJV 
  - https://andbible.org/bible/1Sam.1.2?document=FinRK
- - https://andbible.org/bible/1Sam.1.2?v11n=KJV - 
+ - https://andbible.org/bible/1Sam.1.2?v11n=KJV 
+ - https://andbible.org/bible/1Sam.1.2-1Sam1.5?v11n=KJV 
+ - https://stepbible.org?q=reference=Gen.1.1
+ - https://stepbible.org?q=reference=Gen.1.1&document=FinRK&v11n=KJV
+
 
 ## Enabling feature
 
