@@ -8,3 +8,5 @@ Examples:
  - https://andbible.org/bible/1Sam.1.2?document=FinRK&v11n=KJV 
  - https://andbible.org/bible/1Sam.1.2?document=FinRK
  - https://andbible.org/bible/1Sam.1.2?v11n=KJV - 
+
+Enable feature via App Preferences > Open Bible links in AndBible.
