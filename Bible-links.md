@@ -4,9 +4,22 @@ You can also use the following query parameters:
  - `document`: to open link (by default) in a specified document (if installed).
  - `v11n`: to tell AndBible that link is given in a specific versification.
 
-Examples:
+## Alternative
+
+We also support StepBible.org links in the following format
+
+ - https://stepbible.org?q=reference=REF&document=FinRK&v11n=KJV
+
+And bible.com:
+
+ - https://www.bible.com/fi/bible/1745/1SA.13.FINRK
+
+## Examples
+
  - https://andbible.org/bible/1Sam.1.2?document=FinRK&v11n=KJV 
  - https://andbible.org/bible/1Sam.1.2?document=FinRK
  - https://andbible.org/bible/1Sam.1.2?v11n=KJV - 
+
+## Enabling feature
 
 Enable feature via App Preferences > Open Bible links in AndBible.
