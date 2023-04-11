@@ -16,7 +16,6 @@
   * [Custom font modules](Custom-font-modules)
   * [Google Drive Backup and Sync](Google-Drive-Backup-and-Sync)
   * [Running And Bible in Chrome](Running-And-Bible-in-Chrome)
-  * [Custom CSS (obsolete after 3.3)](Custom-CSS-for-And-Bible)
   * [Font framework (obsolete after 3.3)](Font-Framework)
   * [3rd party module formats](Supported-3rd-party-module-formats)
     * [Experimental MyBible module support](MyBible-module-support)
