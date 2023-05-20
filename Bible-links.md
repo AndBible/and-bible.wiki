@@ -8,9 +8,10 @@ You can also use the following query parameters:
 
 We also support StepBible.org links in the following format
 
- - https://stepbible.org?q=reference=REF&document=FinRK&v11n=KJV
+ - https://stepbible.org?q=reference=REF|version=FinRK&v11n=KJV
 
-(document and v11n are not supported by StepBible but you can use them if you target AndBible)
+"v11n" is not supported by StepBible but you can use it if you target AndBible.
+"version" (document) is supported by StepBible IF their version name is the same as our document name.
 
 And bible.com:
 
