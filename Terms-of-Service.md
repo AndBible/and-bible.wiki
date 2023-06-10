@@ -10,4 +10,4 @@
   - Any information or data stored on the user's Google Drive account is subject to Google's own privacy policy.
 - Apart from the above mentioned exception, AndBible does not collect or store any personal information from users. 
 
-Permanent location to this privacy policy: http://andbible.org/terms.html
+Permanent location to this Terms of Service document: http://andbible.org/terms.html
