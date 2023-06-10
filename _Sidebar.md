@@ -26,5 +26,5 @@
 * Press releases
   * [Bible Study App version 4.0 has been released!](Press-release----Bible-Study-App-version-4.0-has-been-released)
 * [People](People)
-* [Privacy Policy](Privacy-Policy)
-* [Terms of Service](Terms-of-Service)
+* [Privacy Policy](https://andbible.org/privacy.html)
+* [Terms of Service](https://andbible.org/terms.html)
