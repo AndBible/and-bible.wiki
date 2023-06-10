@@ -8,3 +8,5 @@
   - AndBible developers will not take responsibility of any data loss or damage that may occur during the synchronization process. 
   - Any information or data stored on the user's Google Drive account is subject to Google's own privacy policy.
 - Apart from the above mentioned exception, AndBible does not collect or store any personal information from users. 
+
+Permanent location to this privacy policy: http://andbible.org/privacy.html
