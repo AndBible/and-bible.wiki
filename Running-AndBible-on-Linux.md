@@ -11,5 +11,5 @@
 - To make clipboard work:
    - Install pyclip (sudo pip3 install pyclip)
    - Install wl-clipboard (sudo apt install wl-clipboard) 
-   - Reinstall computer
+   - Restart computer
 - If you want to integrate Waydroid with Ubuntu / Gnome UI, set up [multi-window mode](https://docs.waydro.id/usage/waydroid-prop-options) and restart computer. Then AndBible and other apps will be found from system menu.
