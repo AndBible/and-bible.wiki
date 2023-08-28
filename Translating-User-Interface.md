@@ -29,7 +29,7 @@ Translation priorities are like this:
    # This is list of alternative names for the book. "-" or empty if none available. 
    Gen.Alt: -
    # In Finnish, this would be something like this:
-   Gen.Alt: 1moos,1 moos, 1. moos
+   Gen.Alt: 1moos,1 moos,1. moos
 ```
 
  - `Play Store texts` are texts for Google Play Store and F-Droid. Play Store main description will look like this in Play Store: [Play Store main description](https://docs.google.com/document/d/1qvYphf-YrGFT6-lwKvXV9b-v2bIFTng1zYMKDPNSUII/edit).
