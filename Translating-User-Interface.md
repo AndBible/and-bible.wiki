@@ -26,8 +26,8 @@ Translation priorities are like this:
    # This is short version of the book.
    Gen.Short: Gen
 
-   # This is list of alternative names for the book. "-" or empty if none available. 
-   Gen.Alt: -
+   # This is list of alternative names for the book. Leave default, i.e. #Gen.Alt if not defined. 
+   Gen.Alt: #Gen.Alt
    # In Finnish, this would be something like this:
    Gen.Alt: 1moos,1 moos,1. moos
 ```
