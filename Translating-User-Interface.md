@@ -19,7 +19,7 @@ Translation priorities are like this:
 
  - `strings.xml` contains all Android side user interface texts. Please translate short items first. All of this is important to be translated, but if translation takes time several weeks, please prioritize your work such that easy and short strings will get ready sooner.
  - `bibleview.yaml` contains all javascript side user interface texts that are shown in features that are implemented directly on document views ("BibleView"). This is as important to be translated as strings.xml. 
- - `BibleNames` contains Bible book names and abbreviations. If these are missing in your language, please translate basic names and abbreviations of bible book names. Apocrypha is second priority (especially if there are not any documents that support those available in your language). About BibleNames and their Alt entries (see below)[]
+ - `BibleNames` contains Bible book names and abbreviations. If these are missing in your language, please translate basic names and abbreviations of bible book names. Apocrypha is second priority (especially if there are not any documents that support those available in your language). About BibleNames and their Alt entries (see below)[#biblenames-alt-names]
 
  - `Play Store texts` are texts for Google Play Store and F-Droid. Play Store main description will look like this in Play Store: [Play Store main description](https://docs.google.com/document/d/1qvYphf-YrGFT6-lwKvXV9b-v2bIFTng1zYMKDPNSUII/edit).
 
