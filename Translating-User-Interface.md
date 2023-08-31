@@ -34,6 +34,21 @@ Translation priorities are like this:
 
  - `Play Store texts` are texts for Google Play Store and F-Droid. Play Store main description will look like this in Play Store: [Play Store main description](https://docs.google.com/document/d/1qvYphf-YrGFT6-lwKvXV9b-v2bIFTng1zYMKDPNSUII/edit).
 
+## BibleNames Alt names
+
+This resource has traditionally been used to only display Bible book names or their abbreviations in various contexts. So called “Alt”  names (that JSword library supports) have not been used, so it has not mattered how they are translated if translated at all.
+
+Version 5.0 adds support for Epub files. Those files might contain bible references, that AndBible tries to parse and convert to clickable links. In those references, those “Alt” names are heavily used. 
+
+For example, it is important that AndBible detects various abbreviations of “Psalms” in references, like
+- Psalms 1:1
+- Ps 1:1
+- Psalm 1:1
+
+In this case, “Alt” names should be comma-separated list of options, i.e. `Psalms, Ps, Psalm` (spaces between entries or capital letters do not matter, it could be `psalms,ps,psalm` as well.  
+
+Now those “Alt” names are available for translations in Transifex BibleNames resource. 
+
 ## Tips to get translations right ##
 
 To translate many of the user interface strings, you need to know the context in which the string is used in And Bible. We have added context instructions to some of the strings in Transifex. If some context still is not clear to you, you can
