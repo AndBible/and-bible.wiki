@@ -43,5 +43,9 @@ Go ahead and browse some [easy first Issues](https://github.com/AndBible/and-bib
 # Add to developer docs
 We use GitHub Wiki for our [[developer documentation | Developer-documentation]], so if you want to suggest an edit, [make a new Issue](https://github.com/AndBible/docs/issues/new) with your suggestion.
 
+# Support AndBible by buying development work for AndBible
+
+Please see [options in separate page](https://github.com/AndBible/and-bible/wiki/Buy-development-work)
+
 # Discuss something else that doesn't fit in these categories
 If you have something more obscure to discuss, [there's an Issue template for that too](https://github.com/AndBible/and-bible/issues/new?assignees=&labels=Type%3A+Discussion&template=discussion.md&title=). Or, you may be looking for ways to chat in the Discover section of the [AndBible Website](https://andbible.github.io/).
