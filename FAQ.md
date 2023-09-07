@@ -175,3 +175,7 @@ To make sure AndBible does not get upgraded automatically, you might need check 
 Please note that using version 3.3 or lower is unsupported. It might stop working any time, might not work on newer devices, it might not be possible to make module downloads in the future etc, new modules might not work there etc etc. On the other hand, we are working hard on making v4 work for everyone.
 
 Short link to this section: https://andbible.org/go/d43
+
+## Is there a way I can support the project?
+
+Yes, multiple ways. You could contribute by [your skills](How-to-contribute) or [your money](Buy-development-work).
