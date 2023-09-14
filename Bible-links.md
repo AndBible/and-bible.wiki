@@ -4,6 +4,8 @@ You can also use the following query parameters:
  - `document`: to open link (by default) in a specified document (if installed).
  - `v11n`: to tell AndBible that link is given in a specific versification.
 
+AndBible allows copying link of current page via Window button menu -> Copy link to clipboard. 
+
 ## Alternative (Only in non-google builds)
 
 We also support StepBible.org links in the following format
