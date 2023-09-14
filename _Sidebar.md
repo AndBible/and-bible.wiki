@@ -21,7 +21,7 @@
     * [Experimental MyBible module support](MyBible-module-support)
     * [Experimental MySword module support](MySword-module-support)
   * [Custom module repositories](https://github.com/AndBible/and-bible/wiki/Custom-repositories)
-  * [Bible links](https://github.com/AndBible/and-bible/wiki/Bible-links)
+  * [Bible links / Deep linking](https://github.com/AndBible/and-bible/wiki/Bible-links)
   * [Use AndBible on Linux using Waydroid](https://github.com/AndBible/and-bible/wiki/Running-AndBible-on-Linux)
 * [Release Notes](Release-Notes)
   * [v4.0](v4.0-Release-Notes)
