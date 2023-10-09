@@ -1,6 +1,6 @@
-- Install Ubuntu 23.04. From login options make sure you are running Wayland session.
+- Install Ubuntu 23.04 or later version. Some derivatives and older versions do not ship by default with Wayland so if using anything else, make sure Wayland is installed. From login options make sure you are running Wayland session (that is by default at least in 23.10+ basic ubuntu desktops).
   - If running Ubuntu on top of Wayland is not an option for you, you can also use Waydroid via Weston. 
-- Install [Waydroid](https://waydro.id/)
+- Install [Waydroid](https://waydro.id/). Actual [install instructions here](https://docs.waydro.id/usage/install-on-desktops)
 - Run Waydroid and choose to install Android image with GAPPS 
   - GAPPS needed in order to update WebView and to use Google Drive support
 - [Set up Play Services](https://docs.waydro.id/faq/google-play-certification)
