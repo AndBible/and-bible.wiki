@@ -7,9 +7,10 @@
 - [Disable on-screen keyboard](https://docs.waydro.id/faq/disable-on-screen-keyboard) 
 - Install / Upgrade WebView from Google Play. This fixes some issues.
 - Install Google Speech Services from Google Play (if you want to use Text to Speech)
+- Install Google Drive from Google PLay (not needed for Google Drive sync, but you might need it if you have stored any document backups etc in Google Drive).
 - Install AndBible with your preferred method (most people. Google Play).
-- To make clipboard work:
+- To make clipboard work between Android and Ubuntu:
    - Install pyclip (sudo pip3 install pyclip)
    - Install wl-clipboard (sudo apt install wl-clipboard) 
    - Restart computer
-- If you want to integrate Waydroid with Ubuntu / Gnome UI, set up [multi-window mode](https://docs.waydro.id/usage/waydroid-prop-options) and restart computer. Then AndBible and other apps will be found from system menu.
+- If you want to integrate Waydroid with Ubuntu / Gnome UI, set up [multi-window mode](https://docs.waydro.id/usage/waydroid-prop-options) and restart computer. Then AndBible and other apps will be found from system menu. I'm not quite sure if I recommend this setup but you can try it out.
