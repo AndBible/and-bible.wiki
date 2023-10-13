@@ -1,5 +1,4 @@
-Custom repositories specified in this document will be supported in version 5.0+ 
-(to be specified later, now feature exists only in alpha version).
+Custom repositories specified in this document will be supported in version 5.0+ (currently in beta).
 
 ## Repository manifest file
 
