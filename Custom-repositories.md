@@ -29,4 +29,4 @@ If repository does not contain manifest file, user can paste repository root fol
 
 ## MyBible repositories
 
-Mybible repositories [as documented here](https://docs.google.com/document/d/1ZxHHuw7k5BPJ2C0PDacExjfXe8Is11SoREhHGEjrTkU/edit#) are supported also. Only limitation is that only HTTPS connections are supported (AndBible does not event try to download unencrypted HTTP at all). If http URLs are present, https is tried instead.
+MyBible repositories [as documented here](https://docs.google.com/document/d/1ZxHHuw7k5BPJ2C0PDacExjfXe8Is11SoREhHGEjrTkU/edit#) are supported also. Only limitation is that only HTTPS connections are supported (AndBible does not event try to download unencrypted HTTP at all). If http URLs are present, https is tried instead.
