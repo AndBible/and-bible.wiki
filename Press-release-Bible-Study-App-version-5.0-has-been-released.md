@@ -16,13 +16,7 @@ New version (4.0) of Bible Study App by And Bible Open Source Project has been r
 - Bookmarks for non-bible documents
 - Cloud synchronize (via Google drive currently)
 - Discrete mode in main app and separate “calculator” app
-- Workspace colors
-- Chained links windows
-- Synchronize groups
-- Search / filter labels
-- MyBible / MySword modules
 - Custom repositories
-- Deep links
 
 See [Release notes](https://github.com/AndBible/and-bible/wiki/v5.0-Release-Notes) for more details.
 
