@@ -27,6 +27,7 @@
   * [v4.0](v4.0-Release-Notes)
 * Press releases
   * [Bible Study App version 4.0 has been released!](Press-release----Bible-Study-App-version-4.0-has-been-released)
+  * [AndBible Bible Study App version 5.0 has been released!](https://github.com/AndBible/and-bible/wiki/Press-release-Bible-Study-App-version-5.0-has-been-released)
 * [People](People)
 * [Privacy Policy](https://andbible.org/privacy.html)
 * [Terms of Service](https://andbible.org/terms.html)
