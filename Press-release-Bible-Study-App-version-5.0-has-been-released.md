@@ -9,7 +9,7 @@ Contact: [help.andbible@gmail.com](mailto:help.andbible@gmail.com)
 2nd November 2023
 
 ## AndBible (Bible Study) App 5.0 has been released!
-New version (5.0) of AndBible (Bible Study) by And Bible Open Source Project has been released and is now available in [Play Store](https://play.google.com/store/apps/details?id=net.bible.android.activity), [F-Droid](https://f-droid.org/packages/net.bible.android.activity/), [Github](https://github.com/AndBible/and-bible/releases), Samsung Galaxy Store, Huawei AppGallery and in Amazon App Store.  
+New version (5.0) of AndBible (Bible Study) by And Bible Open Source Project has been released and is now available in [Play Store](https://play.google.com/store/apps/details?id=net.bible.android.activity) and will be soon available also on [F-Droid](https://f-droid.org/packages/net.bible.android.activity/), [Github](https://github.com/AndBible/and-bible/releases), Samsung Galaxy Store, Huawei AppGallery and in Amazon App Store.  
 
 **Highlights**:
 - Support for EPUB electronic book format
