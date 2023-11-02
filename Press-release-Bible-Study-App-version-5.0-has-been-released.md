@@ -25,6 +25,13 @@ See [Release notes](https://github.com/AndBible/and-bible/wiki/v5.0-Release-Note
 * [Promotional video](https://youtu.be/xf7m4rSuxGw) (same as for 4.0) 
 * [Tutorials (playlist)](https://www.youtube.com/playlist?list=PLD-W_Iw-N2Mn5N3KSmNsb2IuBbR1XVLke) 
 
+**Sponsor AndBible development**
+
+You can support AndBible project in terms of money by sponsoring professional software development working time.
+See options at https://shop.andbible.org.
+
+**Acknowledgments**
+
 Big thanks to all who have been contributed any code, doing beta testing, reporting bugs!
 
 **Praise and thanks to God!**
