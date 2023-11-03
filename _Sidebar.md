@@ -22,9 +22,7 @@
   * [Custom module repositories](https://github.com/AndBible/and-bible/wiki/Custom-repositories)
   * [Bible links / Deep linking](https://github.com/AndBible/and-bible/wiki/Bible-links)
   * [Use AndBible on Linux using Waydroid](https://github.com/AndBible/and-bible/wiki/Running-AndBible-on-Linux)
-* [Release Notes](Release-Notes)
-  * [v4.0](v4.0-Release-Notes)
-* Press releases
+* Press releases / release notes
   * [Bible Study App version 4.0 has been released!](Press-release----Bible-Study-App-version-4.0-has-been-released)
   * [AndBible Bible Study App version 5.0 has been released!](https://github.com/AndBible/and-bible/wiki/Press-release-Bible-Study-App-version-5.0-has-been-released)
 * [People](People)
