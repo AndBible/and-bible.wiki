@@ -76,8 +76,6 @@ to take advantage of our app. For something like 50-100€ you will get more tha
  - You could [run the app on Windows 11](https://andbible.readthedocs.io/en/latest/getting_started.html#windows-11-setup) (it runs Android apps)
 - You could [run the app on Linux using Waydroid](https://github.com/AndBible/and-bible/wiki/Running-AndBible-on-Linux)
  - You could install [MEmu](https://www.memuplay.com/) or [BlueStack](https://www.bluestacks.com/) to run it emulated on older Windows versions or Mac OSX
- - There is another sword-based app called [Bishop](https://wiki.crosswire.org/Frontends:Bishop), that works both on Android as well as IOS. You could try that.
- - For iPhone, there is another sword-based app, called PocketSword, that you might want to try. 
 
 ## I have downloaded one Bible but how do I download more Bibles, commentaries etc. ##
 
