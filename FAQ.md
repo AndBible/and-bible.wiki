@@ -14,6 +14,8 @@
 - [Where do the Bible translations for AndBible come from?](https://github.com/AndBible/and-bible/wiki/FAQ#where-do-the-bible-translations-for-andbible-come-from)
 - [This app used to be great, but now it is total garbage! Why are you doing this?](https://github.com/AndBible/and-bible/wiki/FAQ#this-app-used-to-be-great-but-now-it-is-total-garbage-why-are-you-doing-this)
 - [How do I downgrade from 5.0 to 4.0, or 4.0 to 3.3?](https://github.com/AndBible/and-bible/wiki/FAQ#how-do-i-downgrade-from-50-to-40-or-40-to-33)
+- [How to get paid NET module working?](https://github.com/AndBible/and-bible/wiki/FAQ#how-to-get-paid-net-module-working)
+- [Is there a way I can support the project?](https://github.com/AndBible/and-bible/wiki/FAQ#is-there-a-way-i-can-support-the-project)
 
 ## I can't find ESV any more in Downloads. What's wrong?
 
