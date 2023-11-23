@@ -48,7 +48,7 @@ AndBible developers don't fix module issues. Modules used by AndBible are provid
 
 **AndBible/AndBible Extra:** Raise and issue on our [Github issues page](https://github.com/AndBible/and-bible/issues)
 
-## I have older phone, that doesn't have Android 5.0+. Can I use AndBible?
+## I have older phone, that doesn't have Android 6.0+. Can I use AndBible?
 
 Yes, you can download older versions here:
 | Android | AB Version | Link to download |
