@@ -55,7 +55,8 @@ Yes, you can download older versions here:
 |---|---|---|
 | 2.3 (Gingerbread) and newer | 2.9.5 (Not supported) | [Download](https://github.com/AndBible/and-bible/releases/tag/build-02.09.05) |
 | 4.4 (KitKat) and newer | 3.2.343 (Not supported) | [Download](https://github.com/AndBible/and-bible/releases/tag/v3.2.343) |
-| 5.0 (Lollipop) and newer| Latest | [Download](https://github.com/AndBible/and-bible/releases/latest) |
+| 5.0 (Lollipop) and newer| 4.0.687 | [Download](https://github.com/AndBible/and-bible/releases/tag/production-687) |
+| 6.0 (Marshmallow) and newer| Latest | [Download](https://github.com/AndBible/and-bible/releases/latest) |
 
 ## Is there any way to change the voice of the speech synthesis in AndBible?
 
