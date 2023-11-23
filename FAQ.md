@@ -176,6 +176,17 @@ Please note that using version 3.3 or lower is unsupported. It might stop workin
 
 Short link to this section: https://andbible.org/go/d43
 
+## How to get paid NET module working?
+
+1. At https://store.bible.org/store/product/108, buy "NET Bible Crosswire Bible Society Sword module (Premium Version) [NOT e-Sword]" for $19.95 USD.
+2. You will receive an email with a link to a download page and an unlock code.
+3. At the linked page, click on "The Sword for Windows version (all Microsoft Windows platforms - AKA BibleCS)" or go straight to "https://bible.org//assets/sword/net_win_install.html".
+4. You will find links for netnotes and the net module. As far as I can tell, only of the files is needed. I used the netnotes successfully. Download which ever one you want.
+5. In AndBible, use Backup & Restore>Restore>Documents, then click RESTORE FROM.
+6. Browse to your downloaded file and select it.
+7. Once it installs, go to Choose Document in the main menu. You will see netnotes with a red lock. Tap on it and enter the unlock code you received in the email from [Bible.org](https://bible.org/).
+With this completed, you now have access to all the notes. In my case, all my bookmarks and notes that were tied to the NetFree version were intact and accessible in NET Notes.
+
 ## Is there a way I can support the project?
 
 Yes, multiple ways. You could contribute by [your skills](How-to-contribute) or [your money](Buy-development-work).
