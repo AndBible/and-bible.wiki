@@ -169,14 +169,14 @@ Go to `Main menu > Backup & Restore`
 1. From under `Import & Export`, select an earlier backup (file called `dbBackup-33-*.db` when upgrading from 3.3 and `dbBackup-57-*.db` when upgrading from 4.0 (where * is timestamp)) to be exported (it is preserved for 3 months). Back it up somewhere - either on your device or send it to yourself. **Make sure this file has been saved correctly**. 
 2. You might want to backup other documents from this screen as well. This will save you having to download them again. Use the `Share or backup documents to` option to do that.
 3. Now uninstall the app as normal.
-4. Then install [3.3](https://github.com/AndBible/and-bible/releases/tag/production-400) or [4.0](https://github.com/AndBible/and-bible/releases/tag/production-687) form Github Releases page. This will probably prompt you to allow installs from Unknown Sources. Change the setting so you can install the desired version.
+4. Then install earlier version [3.3](https://github.com/AndBible/and-bible/releases/tag/production-400) (from 4.0) or [4.0](https://github.com/AndBible/and-bible/releases/tag/production-687) (from 5.0) form Github Releases page. This will probably prompt you to allow installs from Unknown Sources. Change the setting so you can install the desired version.
 5. Then from `Main Menu > Backup & Restore`, restore the backup file that you just exported.
 
 To make sure AndBible does not get upgraded automatically, you might need check your auto-update settings in Google Play (or in any other App store you that are using that provides AndBible). 
 
-Please note that using version 3.3 or lower is unsupported. It might stop working any time, might not work on newer devices, it might not be possible to make module downloads in the future etc, new modules might not work there etc etc. On the other hand, we are working hard on making v4 work for everyone.
+Please note that using versions other than latest is unsupported. It might stop working any time, might not work on newer devices, it might not be possible to make module downloads in the future etc, new modules might not work there etc etc. On the other hand, we are working hard on making v4 work for everyone.
 
-Short link to this section: https://andbible.org/go/d43
+Short link to this section: https://andbible.github.io/go/d43
 
 ## How to get paid NET module working?
 
