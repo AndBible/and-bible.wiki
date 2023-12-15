@@ -146,7 +146,7 @@ We have made some things different but we don't believe they are necessarily har
 It is very rare that we remove functionality. It is more likely that the functionality is now performed differently. Check the video tutorials or contact us and we can help.
 
 ### I just want the old app back.
-We add features that we want in a Bible app. One of the advantages of doing this work for free is that we can choose what we think is important to us. We are sorry if you don't like it. But all our hard work is freely available so you could go back to the old app or even make your own (or pay someone to do it for you). But [here is how you can get it](https://github.com/AndBible/and-bible/wiki/FAQ#how-do-i-downgrade-from-40-to-33).
+We add features that we want in a Bible app. One of the advantages of doing this work for free is that we can choose what we think is important to us. We are sorry if you don't like it. But all our hard work is freely available so you could go back to the old app or even make your own (or pay someone to do it for you). But [here is how you can get it](https://andbible.github.io/go/d43).
 
 ### You added bugs. Why?
 We did a lot of testing - months - before releasing it to the general community. There were no serious bugs when it was released. But the trouble with Android devices is there are SO many of them and they do things quite differently. Many bugs related to older devices. Some bugs related to particular manufactures. 
