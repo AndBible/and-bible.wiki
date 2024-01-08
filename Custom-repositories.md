@@ -4,15 +4,15 @@ Custom repositories specified in this document will be supported in version 5.0+
 
 Sword repository should contain manifest json file of the following format:
 
-```
+```json
 {
-  name: "AndBible test",
-  description: "Test module repository maintained by AndBible development team",
-  manifestUrl: "https://andbible.github.io/data/andbible/test/manifest.json",
-  type: "sword-https",
-  host: "andbible.github.io",
-  catalogDirectory: "/data/andbible/test",
-  packageDirectory: "/data/andbible/test/zip"
+  "name": "AndBible test",
+  "description": "Test module repository maintained by AndBible development team",
+  "manifestUrl": "https://andbible.github.io/data/andbible/test/manifest.json",
+  "type": "sword-https",
+  "host": "andbible.github.io",
+  "catalogDirectory": "/data/andbible/test",
+  "packageDirectory": "/data/andbible/test/zip"
 }
 
 ```
