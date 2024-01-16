@@ -12,7 +12,7 @@
   * [Support project by buying development work](Buy-development-work)
 * [Backup & Restore](Backup-&-Restore)
 * [Reading Plans](Reading-Plans)
-* [Discrete build (for the persecuted)] (Discrete-build)
+* [Discrete build (for the persecuted)](Discrete-build)
 * And Bible Advanced Usage
   * [Custom CSS](Custom-CSS-for-modules-for-And-Bible)
   * [Custom font modules](Custom-font-modules)
