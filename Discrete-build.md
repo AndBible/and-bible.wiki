@@ -11,6 +11,6 @@ When app is set up, pin can be changed in Application Preferences > Calculator P
 
 ### Download
 
-Latest ALPHA build (calculator-alpha-###.apk): [4.0.660.2-alpha](https://github.com/AndBible/and-bible/releases/tag/alpha-660.2)
+Latest build: https://github.com/AndBible/and-bible/releases/latest
 
-Please note: this is still under development/testing and should not be used in unsafe environment.
+Click the assets drop-down and download the `calculator-production-###.apk` file.
