@@ -71,7 +71,8 @@ If you are using Google Text To Speech Engine in particular (which you can also 
 No, unfortunately this app is exclusively for Android at the moment, and there are no 
 plans to make it for iPhone, as long as there are no easy paths of porting native Android
 apps to iOS. It would require a passionate professional IOS developer volunteer with significant 
-amount of time available for contributions to join the project to get that done. 
+amount of time available for contributions to join the project to get that done (or perhaps 100-200k€ funding 
+allowing hiring a full-time IOS developer to make IOS implementation).  
 
 Our recommended options:
  - consider buying a cheap Android tablet device (however, preferrably with most recent Android version)
