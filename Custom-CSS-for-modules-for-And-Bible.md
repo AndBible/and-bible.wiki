@@ -86,3 +86,7 @@ Please see [Android Webview Remote debugging guide](https://developer.chrome.com
 ## Examples
 
 See https://github.com/AndBible/special-modules/
+
+# Want us to make custom CSS module for you?
+
+Tuomas can make it. For most customization, it takes 30 minutes of work (see [pricing](https://shop.tuomasairaksinen.fi/page/info)). You can contact him for details via [email](help.andbible@gmail.com).
