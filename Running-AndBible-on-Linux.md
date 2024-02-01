@@ -14,3 +14,5 @@
    - Install wl-clipboard (sudo apt install wl-clipboard) 
    - Restart computer
 - If you want to integrate Waydroid with Ubuntu / Gnome UI, set up [multi-window mode](https://docs.waydro.id/usage/waydroid-prop-options) and restart computer. Then AndBible and other apps will be found from system menu. I'm not quite sure if I recommend this setup but you can try it out.
+
+See also: [Video demo](https://www.youtube.com/watch?v=_r5Dz7xCy44)
