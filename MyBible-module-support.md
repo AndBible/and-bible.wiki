@@ -7,6 +7,8 @@ Starting from `4.0.640` there is an experimental module support for MyBible modu
 3. Copy MyBible module files there. If you have MyBible installed, you can find its module files in `Android/data/ua.mybible/files/MyBible` (look for `*.SQLite3` files).
 4. Restart And Bible and you will find the modules now installed.
 
+You can also install MyBible modules via "Load Documents from a file" feature. See [3rd party module support](https://github.com/AndBible/and-bible/wiki/Supported-3rd-party-module-formats) page for more instructions.
+
 
 ## Module creators
 
