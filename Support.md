@@ -33,4 +33,4 @@ We have prepared many useful tutorial videos that help you get better grasp of t
 
 # Documentation
 
-See [documentation at readthedocs](https://andbible.readthedocs.io/en/latest/)
+See [documentation at readthedocs](https://docs.andbible.org/en/latest/)
