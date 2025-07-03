@@ -28,7 +28,7 @@ Help extend the module library by [making new modules](https://www.crosswire.org
 AndBible always needs new tutorial GIFs/videos, promo images, etc. Ask us what we need (or make a suggestion) by posting a message in the Google Group. If you prefer, you can also contact us at help.andbible@gmail.com.
 
 # Translate
-Everyone is welcome to help translating AndBible to different languages via easy to use web-based Transifex tool. Check [our progress in Transifex](https://www.transifex.com/mjdenham/andbible/). See the [[translator guide | Translating-User-Interface]] to get started.
+Everyone is welcome to help translating AndBible to different languages via easy to use web-based Transifex tool. Check [our progress in Transifex](https://app.transifex.com/mjdenham/andbible/). See the [[translator guide | Translating-User-Interface]] to get started.
 
 # Make a how-to guide for a feature
 If you want to create or update a guide, please [open a request](https://github.com/AndBible/docs/issues/new) with your wording or [media](#create-media), or just ask for feedback on your idea before you start. You can help AndBible users by making a guide to appear in the app, website, or both!
