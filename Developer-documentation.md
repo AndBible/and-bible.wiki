@@ -123,24 +123,3 @@ Please name your branches using the following syntax: `<type>/#<issue-number>_<n
 - `<name>` is a short human-readable name, spaces replaced with underscores
 
 Example: `feature/#100_improve_layout`
-
-## Release testing
- - Test fresh install
- - Test migrations
-
-## Making a new release
-
- - Test release (see Release testing)
- - About 1-2 weeks before, `tx push -s` and call for translators
-    - Write release notes on a ticket (see for example #474)
-    - Write translator context ticket (see for example #472)
- - Increment major or minor version and release 'release candidate' (RC) in Play Store
- - Prepare introduction video (See #475 for example)
- - Update translations (`make tx-pull`)
- - Update Play Store & F-Droid & website description texts if needed (`make fastlane-supply`)
- - Merge develop to current-stable
- - Create new release/ branch from current-stable
- - Update .github/workflows/config.properties file
- - Tag a release (vx.x.xxx) and release in Play Store
- - Tag a f-droid release (vx.x.xxx-fdroid) for new automatic f-droid build
- - Make a facebook post
