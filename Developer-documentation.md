@@ -18,16 +18,7 @@ git clone https://github.com/AndBible/and-bible.git
 
 2. In Android Studio, select **File > Open** and open the `and-bible/and-bible` folder (the one with the green compass icon).
 
-3. Install Node.js dependencies for the Vue.js frontend:
-```
-cd app/bibleview-js
-npm install
-```
-
-4. Build the Vue.js frontend (required before running the app):
-```
-npm run build-debug
-```
+3. Build and run the app. Node.js dependencies and the Vue.js frontend are built automatically as part of the Gradle build.
 
 ### Run a separate debug app on your device
 
