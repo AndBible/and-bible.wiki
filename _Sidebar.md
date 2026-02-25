@@ -8,7 +8,6 @@
   * [Developer documentation](Developer-documentation)
   * [Translate User Interface](Translating-User-Interface)
   * [Beta testing](Beta-testing)
-  * [Find new Bible translations](Get-permission-to-make-more-Bibles-available)
   * [Support project by buying development work](Buy-development-work)
 * [Backup & Restore](Backup-&-Restore)
 * [Reading Plans](Reading-Plans)
